@@ -427,6 +427,29 @@ ul.plain li::marker{color:var(--gold)}
 
 var DISCLOSURES = [
   {
+    year: 2025, posted: '2026-12-14',
+    carry: 166131944, income: 120000, expense: 12416598, next: 153835346,
+    items: [
+      { name: '통신비', amount: 274320 },
+      { name: '수도광열비', amount: 19780 },
+      { name: '전력비', amount: 92010 },
+      { name: '지방세납부', amount: 468310 },
+      { name: '세무컨설팅', amount: 350000 },
+      { name: '방범비', amount: 24790 },
+      { name: '건물관리비', amount: 8765029 },
+      { name: '자료구입비', amount: 2422359 }
+    ],
+    docs: [{ label: '접수증·명세서', file: '(25년)기부금모급신고접수증.pdf' }],
+    corrections: []
+  },
+  {
+    year: 2024, posted: '2026-12-14',
+    carry: 177106643, income: 20000, expense: 10994699, next: 166131944,
+    items: [],
+    docs: [],
+    corrections: []
+  },
+  {
     year: 2023, posted: '2024-10-30',
     carry: 188105552, income: 510000, expense: 11508909, next: 177106643,
     items: [
@@ -438,7 +461,7 @@ var DISCLOSURES = [
       { name: '세금과공과', amount: 492040 },
       { name: '자료구입비 외', amount: 30000 }
     ],
-    docs: [{ label: '명세서(블로그 사본)', file: '2023_기부금명세서_블로그사본.jpg' }],
+    docs: [{ label: '명세서(엑셀)', file: '2023 연간기부금모금액_활용실적명세서.xls' }],
     corrections: []
   },
   {
@@ -454,7 +477,7 @@ var DISCLOSURES = [
       { name: '자료구입비', amount: 365050 },
       { name: '시설소모품비', amount: 4450300 }
     ],
-    docs: [{ label: '명세서(블로그 사본)', file: '2022_기부금명세서_블로그사본.jpg' }],
+    docs: [{ label: '명세서(엑셀)', file: '2022 연간기부금모금액_활용실적명세서.xls' }],
     corrections: []
   },
   {
@@ -471,9 +494,9 @@ var DISCLOSURES = [
       { name: '소모품비', amount: 466300 },
       { name: '지급수수료', amount: 4184750 },
       { name: '자료구입비', amount: 430540 },
-      { name: '시설소모품비(추정)', amount: 226000, memo: '사진에서 잘린 줄: 총지출에서 뺀 금액, 원본 확인 필요' }
+      { name: '시설소모품비', amount: 226000 }
     ],
-    docs: [{ label: '명세서(블로그 사본)', file: '2021_기부금명세서_블로그사본.jpg' }],
+    docs: [{ label: '명세서(엑셀)', file: '2021 연간기부금모금액_활용실적명세서.xls' }],
     corrections: []
   },
   {
@@ -491,14 +514,27 @@ var DISCLOSURES = [
       { name: '시설소모품비', amount: 828000 },
       { name: '자료구입비', amount: 193320 }
     ],
-    docs: [{ label: '명세서(블로그 사본)', file: '2020_기부금명세서_블로그사본.jpg' }],
+    docs: [{ label: '명세서(엑셀)', file: '2020 연간기부금모금액_활용실적명세서.xls' }],
     corrections: []
   },
   {
     year: 2019, posted: '2024-10-30',
-    carry: 114310444, income: null, expense: null, next: 113738516,
-    items: [],
-    docs: [],
+    carry: 114310444, income: 20690022, expense: 21261950, next: 113738516,
+    items: [
+      { name: '여비교통비', amount: 551400 },
+      { name: '통신비', amount: 854720 },
+      { name: '수도광열비', amount: 391040 },
+      { name: '세금과공과', amount: 62500 },
+      { name: '지급임차료', amount: 805000 },
+      { name: '도서인쇄비', amount: 2264000 },
+      { name: '회의비', amount: 3619700 },
+      { name: '소모품비', amount: 3885270 },
+      { name: '지급수수료', amount: 6079800 },
+      { name: '광고선전비', amount: 1146200 },
+      { name: '시설소모품비', amount: 398600 },
+      { name: '자료구입비', amount: 1203720 }
+    ],
+    docs: [{ label: '명세서(엑셀)', file: '2019 연간기부금모금액_활용실적명세서.xls' }],
     corrections: []
   },
   {
@@ -519,20 +555,21 @@ var DISCLOSURES = [
       { name: '시설소모품비', amount: 445910 },
       { name: '자료구입비', amount: 5966820 }
     ],
-    docs: [
-      { label: '명세서 원본(엑셀)', file: '2018_기부금명세서_원본.xls' },
-      { label: '명세서 1쪽', file: '2018_기부금명세서_블로그사본_1.jpg' },
-      { label: '명세서 2쪽', file: '2018_기부금명세서_블로그사본_2.jpg' }
-    ],
+    docs: [{ label: '명세서(엑셀)', file: '2018 연간기부금모금액_활용실적명세서.xls' }],
     corrections: []
   }
 ];
 
 /* 결산·공시 보고서. 파일을 올린 뒤 file 에 '파일이름.pdf' 를 적습니다. */
 var REPORTS = [
-  { date: '2024-07-01', title: '2024년 결산보고서', file: '' },
-  { date: '2024-07-01', title: '2024년 연간기부금모금액 및 활용실적보고서 (기부금단체 점검결과 보고서 포함)', file: '' },
-  { date: '2024-07-01', title: '2024년 공익법인 출연재산등에 대한 보고서 (공익법인 결산서류등의 공시 접수증 포함)', file: '' }
+  { date: '2026-12-14', title: '2025년 결산보고서', file: '25년결산보고서(운석장면).pdf' },
+  { date: '2026-12-14', title: '2025년 공익법인 결산서류 공시 접수증', file: '(25년)결산서류등공시접수증.pdf' },
+  { date: '2026-12-14', title: '2025년 공익법인 출연재산 보고 접수증', file: '(25년)출연재산보고접수증.pdf' },
+  { date: '2024-07-01', title: '2024년 결산보고서', file: '결산보고서(2024년).pdf' },
+  { date: '2024-07-01', title: '2024년 결산부속서류 (손익계산서)', file: '결산부속서류(손익계산서).pdf' },
+  { date: '2024-07-01', title: '2024년 연간기부금모금액 및 활용실적보고서', file: '연간기부금모금액및활용실적명세서(2024).pdf' },
+  { date: '2024-07-01', title: '2024년 기부금단체 점검결과 보고서', file: '기부금단체점검결과보고서(접수증2024).pdf' },
+  { date: '2024-07-01', title: '2024년 공익법인 출연재산등에 대한 보고서 (공익법인 결산서류등의 공시 접수증 포함)', file: '공익법인결산서류등의공시접수증(2024).pdf' }
 ];
 
 /*
@@ -662,7 +699,7 @@ function showYear(year) {
   }).join('');
   var d = DISCLOSURES.filter(function (x) { return x.year === year; })[0];
   var box = document.getElementById('detail');
-  if (!d.items.length) { box.innerHTML = '<p>명세서 참고</p>'; return; }
+  if (!d.items.length) { box.innerHTML = '<p>지출 항목 자료를 준비 중입니다.</p>'; return; }
   var sum = d.items.reduce(function (s, i) { return s + i.amount; }, 0);
   box.innerHTML = '<table><thead><tr><th>지출 목적</th><th class="num">금액(원)</th></tr></thead><tbody>' +
     d.items.map(function (i) {
